@@ -1,0 +1,4 @@
+headers = ../bridge-runtime/include/bridge_UserService.h ../bridge-runtime/include/bridge_runtime.h
+compilerOpts = -I../bridge-runtime/include
+linkerOpts = -L../bridge-runtime -lbridge_runtime
+
