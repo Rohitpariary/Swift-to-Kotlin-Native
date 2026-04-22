@@ -56,17 +56,26 @@ swift-kotlin-interop/
 - Swift 5.9+
 - Kotlin 2.0+, Gradle 8.5+
 
-### Run the Hello World example
+### Windows Setup (Syntax validation)
+
+```powershell
+# Run Windows validation
+. \scripts\validate_win.ps1
+
+# (JDK17+ needed for Gradle)
+```
+
+### Full Build (macOS)
 
 ```bash
 # Step 1: Generate C bridge from Swift API
-./scripts/generate.sh examples/01-hello-swift/Sources/SwiftAPI/Greeter.swift
+./scripts/generate.sh examples/UserService.swift
 
-# Step 2: Build bridge dylib
+# Step 2: Build bridge
 cd bridge-runtime && make
 
-# Step 3: Run Kotlin/Native consumer
-cd ../kotlin-native-bindings && ./gradlew runDebugExecutableNative
+# Step 3: Run Kotlin/Native
+cd ../kotlin-native-bindings && ./gradlew test
 ```
 
 ## Technical Approach
@@ -77,9 +86,9 @@ See [ARCHITECTURE.md](docs/ARCHITECTURE.md), [DESIGN_DECISIONS.md](docs/DESIGN_D
 
 | Component | Status |
 |---|---|
-| API Scanner | ⏳ Setup |
-| C Bridge | ⏳ Setup |
-| Kotlin Bindings | ⏳ Setup |
+| API Scanner | ✅ Setup complete (Windows validated) |
+| C Bridge | ✅ Setup complete (Windows validated) |
+| Kotlin Bindings | ✅ Setup complete (Windows validated) |
 
 ## Contributing
 

@@ -30,4 +30,4 @@ if (Test-Path "bridge-runtime/src/handle_table.c") {
 }
 
 Write-Host "All syntax files present! Runtime build requires macOS VM."
-Write-Host "Run: ./scripts/validate.ps1" -ForegroundColor Green
+Write-Host "Run: .\scripts\validate.ps1" -ForegroundColor Green

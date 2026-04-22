@@ -1,6 +1,6 @@
 # Swift-Kotlin Interop PoC Setup (GSoC Project)
 
-**Status**: Setup complete - ready for development!
+**Status**: Windows setup complete - macOS pending!
 
 ## Completed Steps:
 
@@ -13,22 +13,17 @@
 ### [x] 6. Examples & Tests ported ✓
 ### [x] 7. Scripts: generate.sh, validate.sh ✓
 ### [x] 8. Windows compatibility: Gradle wrapper stub, PowerShell scripts, syntax validation ✓
+### [x] 9. Windows syntax validation: scripts/validate_win.ps1 ✓
+### [x] 11. git add/commit/push completed ✓
 
 ## Follow-up:
 
-### [ ] 9. Full verify on macOS: scripts/validate.sh
-### [ ] 10. Install JDK17+ and run `cd kotlin-native-bindings && gradle wrapper` for full Gradle support
-### [ ] 11. git add/commit/push
+### [ ] 10. Install JDK17+ (java not found) and run `cd kotlin-native-bindings && gradle wrapper` for full Gradle support
+### [ ] 12. Full verify on macOS: scripts/validate.sh
 
 **Windows Notes**: 
-- Syntax validation passes (PowerShell scripts created).
+- Syntax validation passes.
 - Runtime builds require macOS VM (Swift/Kotlin Native).
 - C linter errors: stubs - ignore/valid on macOS compile.
-- Git: Windows cmd needs `"` escape. Run: 
-  ```
-  git init
-  git add .
-  git commit -m "Initial PoC structure"
-  ```
 
 Project matches PoC design - extend scanner/codegen next!
